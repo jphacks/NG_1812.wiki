@@ -4,4 +4,5 @@ https://github-auth.azurewebsites.net/github/login
 
 # Github Login の Callback
 https://jphacks.azurewebsites.net/management/management.html    
-Cookie に ```accessToken``` の key で保存されてるはずです
+開いた管理画面のURLQuery の code の名前で渡ってきます。
+それが、UID です。
